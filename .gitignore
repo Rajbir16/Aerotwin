@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+scientific_ml/data/*.npz
+scientific_ml/outputs/
+scientific_ml/*.pth
+scientific_ml/*.json
+scientific_ml/*.png
+frontend/node_modules/
+frontend/dist/
+.DS_Store
